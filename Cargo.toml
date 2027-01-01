@@ -1,0 +1,24 @@
+[package]
+name = "wanparty"
+version = "0.4.1"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.105"
+clap = { version = "4.6.10", features = ["derive"] }
+data-encoding = "2.12.0"
+iroh = { version = "1.7.0", features = ["unstable-net-report", "unstable-custom-transports"] }
+libc = "0.2.192"
+n0-future = "0.3"
+nix = { version = "0.32.0", features = ["socket", "user", "uio", "fs"] }
+rand = "0.10.5"
+reqwest = { version = "0.13.6", default-features = false, features = ["rustls-no-provider"] }
+rustls = { version = "0.23.49", default-features = false, features = ["ring", "std"] }
+serde_json = "1.0.158"
+tokio = { version = "1.55.1", features = ["full"] }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+libproc = "0.15.0"
+
+[workspace]
+members = ["paintparty"]

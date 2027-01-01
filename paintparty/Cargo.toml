@@ -1,0 +1,9 @@
+[package]
+name = "paintparty"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+crossterm = "0.29"
+if-addrs = "0.13"
+rand = "0.9"
